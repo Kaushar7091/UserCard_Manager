@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Profile UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #1a1a1a;
+        color: #f5f5f5;
+      }
+    </style>
+  </head>
+  <body class="p-8">
+    <!-- Add User Form Container -->
+    <div
+      class="container mx-auto max-w-2xl p-6 md:p-10 bg-[#252525] rounded-3xl shadow-xl mb-8"
+    >
+      <!-- Add User Form Section -->
+      <section id="add-user-form">
+        <div class="text-center mb-8">
+          <h1 class="text-3xl font-semibold text-white">Add User</h1>
+        </div>
+
+        <form class="space-y-6">
+          <!-- Name Field -->
+          <div>
+            <label
+              for="name"
+              class="block text-sm font-medium text-gray-400 mb-1"
+              >Name</label
+            >
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="w-full p-3 bg-[#333] border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300"
+            />
+          </div>
+
+          <!-- Role Field -->
+          <div>
+            <label
+              for="role"
+              class="block text-sm font-medium text-gray-400 mb-1"
+              >Role</label
+            >
+            <input
+              type="text"
+              id="role"
+              name="role"
+              class="w-full p-3 bg-[#333] border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300"
+            />
+          </div>
+
+          <!-- Bio Field -->
+          <div>
+            <label
+              for="bio"
+              class="block text-sm font-medium text-gray-400 mb-1"
+              >Bio</label
+            >
+            <textarea
+              id="bio"
+              name="bio"
+              rows="4"
+              class="w-full p-3 bg-[#333] border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300 resize-none"
+            ></textarea>
+          </div>
+
+          <!-- Photo URL Field -->
+          <div>
+            <label
+              for="photo-url"
+              class="block text-sm font-medium text-gray-400 mb-1"
+              >Photo URL</label
+            >
+            <input
+              type="url"
+              id="photo-url"
+              name="photo-url"
+              class="w-full p-3 bg-[#333] border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300"
+            />
+          </div>
+
+          <!-- Submit Button -->
+          <div class="text-center">
+            <button
+              type="submit"
+              class="w-full py-3 px-6 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow-md transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-[#252525]"
+            >
+              Submit
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- User Cards Section -->
+    <section id="user-cards" class="container mx-auto max-w-4xl">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Sample User Card -->
+        ...
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
